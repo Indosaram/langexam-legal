@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LangExam - 언어 학습 앱</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --bg-primary: #ffffff;
+            --bg-secondary: #f8f9fa;
+            --text-primary: #1a1a1a;
+            --text-secondary: #666666;
+            --accent: #007aff;
+            --border: #e5e5e5;
+            --card-bg: #ffffff;
+            --shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg-primary: #0d0d0d;
+                --bg-secondary: #1a1a1a;
+                --text-primary: #ffffff;
+                --text-secondary: #a0a0a0;
+                --accent: #0a84ff;
+                --border: #2a2a2a;
+                --card-bg: #1c1c1e;
+                --shadow: 0 2px 8px rgba(0,0,0,0.3);
+            }
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+        header {
+            background-color: var(--bg-secondary);
+            padding: 3rem 1.5rem;
+            text-align: center;
+            border-bottom: 1px solid var(--border);
+        }
+        header h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.02em;
+        }
+        header p {
+            color: var(--text-secondary);
+            font-size: 1.1rem;
+        }
+        main {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem;
+        }
+        .intro {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        .intro h2 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        .intro p {
+            color: var(--text-secondary);
+        }
+        .apps-grid {
+            display: grid;
+            gap: 1rem;
+            margin-bottom: 3rem;
+        }
+        .app-card {
+            background-color: var(--card-bg);
+            border-radius: 12px;
+            padding: 1.5rem;
+            box-shadow: var(--shadow);
+            border: 1px solid var(--border);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .app-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+        }
+        .app-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+        .app-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: 14px;
+            background: linear-gradient(135deg, var(--accent), #5856d6);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.75rem;
+        }
+        .app-info h3 {
+            font-size: 1.25rem;
+            margin-bottom: 0.25rem;
+        }
+        .app-info span {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+        .app-links {
+            display: flex;
+            gap: 0.75rem;
+            flex-wrap: wrap;
+        }
+        .app-links a {
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+        .app-links a.primary {
+            background-color: var(--accent);
+            color: white;
+        }
+        .app-links a.secondary {
+            background-color: var(--bg-secondary);
+            color: var(--text-primary);
+            border: 1px solid var(--border);
+        }
+        .app-links a:hover {
+            opacity: 0.85;
+        }
+        .contact {
+            background-color: var(--bg-secondary);
+            border-radius: 12px;
+            padding: 2rem;
+            text-align: center;
+            border: 1px solid var(--border);
+        }
+        .contact h3 {
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+            color: var(--text-secondary);
+        }
+        .contact a {
+            color: var(--accent);
+            text-decoration: none;
+            font-size: 1.1rem;
+        }
+        .contact a:hover {
+            text-decoration: underline;
+        }
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            border-top: 1px solid var(--border);
+        }
+        @media (max-width: 480px) {
+            header h1 {
+                font-size: 1.5rem;
+            }
+            .app-card {
+                padding: 1.25rem;
+            }
+            .app-icon {
+                width: 48px;
+                height: 48px;
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>LangExam</h1>
+        <p>언어 시험 대비를 위한 스마트 학습 앱</p>
+    </header>
+    
+    <main>
+        <section class="intro">
+            <h2>6가지 언어, 하나의 목표</h2>
+            <p>간격 반복(Spaced Repetition) 알고리즘으로 효율적인 어휘 학습을 경험하세요.<br>
+            모든 데이터는 기기에 안전하게 저장되며, 오프라인에서도 사용 가능합니다.</p>
+        </section>
+        
+        <section class="apps-grid">
+            <article class="app-card">
+                <div class="app-header">
+                    <div class="app-icon">🇰🇷</div>
+                    <div class="app-info">
+                        <h3>Topiku</h3>
+                        <span>한국어능력시험(TOPIK) 대비</span>
+                    </div>
+                </div>
+                <div class="app-links">
+                    <a href="privacy-policy.html?app=topiku" class="secondary">개인정보처리방침</a>
+                    <a href="terms-of-service.html?app=topiku" class="secondary">이용약관</a>
+                </div>
+            </article>
+            
+            <article class="app-card">
+                <div class="app-header">
+                    <div class="app-icon">🇯🇵</div>
+                    <div class="app-info">
+                        <h3>JLPTku</h3>
+                        <span>일본어능력시험(JLPT) 대비</span>
+                    </div>
+                </div>
+                <div class="app-links">
+                    <a href="privacy-policy.html?app=jlptku" class="secondary">개인정보처리방침</a>
+                    <a href="terms-of-service.html?app=jlptku" class="secondary">이용약관</a>
+                </div>
+            </article>
+            
+            <article class="app-card">
+                <div class="app-header">
+                    <div class="app-icon">🇨🇳</div>
+                    <div class="app-info">
+                        <h3>Hsku</h3>
+                        <span>중국어능력시험(HSK) 대비</span>
+                    </div>
+                </div>
+                <div class="app-links">
+                    <a href="privacy-policy.html?app=hsku" class="secondary">개인정보처리방침</a>
+                    <a href="terms-of-service.html?app=hsku" class="secondary">이용약관</a>
+                </div>
+            </article>
+            
+            <article class="app-card">
+                <div class="app-header">
+                    <div class="app-icon">🇫🇷</div>
+                    <div class="app-info">
+                        <h3>Delfku</h3>
+                        <span>프랑스어능력시험(DELF) 대비</span>
+                    </div>
+                </div>
+                <div class="app-links">
+                    <a href="privacy-policy.html?app=delfku" class="secondary">개인정보처리방침</a>
+                    <a href="terms-of-service.html?app=delfku" class="secondary">이용약관</a>
+                </div>
+            </article>
+            
+            <article class="app-card">
+                <div class="app-header">
+                    <div class="app-icon">🇪🇸</div>
+                    <div class="app-info">
+                        <h3>Deleku</h3>
+                        <span>스페인어능력시험(DELE) 대비</span>
+                    </div>
+                </div>
+                <div class="app-links">
+                    <a href="privacy-policy.html?app=deleku" class="secondary">개인정보처리방침</a>
+                    <a href="terms-of-service.html?app=deleku" class="secondary">이용약관</a>
+                </div>
+            </article>
+            
+            <article class="app-card">
+                <div class="app-header">
+                    <div class="app-icon">🇩🇪</div>
+                    <div class="app-info">
+                        <h3>Goetheku</h3>
+                        <span>독일어능력시험(Goethe) 대비</span>
+                    </div>
+                </div>
+                <div class="app-links">
+                    <a href="privacy-policy.html?app=goetheku" class="secondary">개인정보처리방침</a>
+                    <a href="terms-of-service.html?app=goetheku" class="secondary">이용약관</a>
+                </div>
+            </article>
+        </section>
+        
+        <section class="contact">
+            <h3>문의사항이 있으신가요?</h3>
+            <a href="mailto:freedom_zero@naver.com">freedom_zero@naver.com</a>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2026 LangExam. All rights reserved.</p>
+    </footer>
+</body>
+</html>
