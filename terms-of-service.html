@@ -157,6 +157,7 @@
         <div class="header-content">
             <a href="index.html" class="back-link">← 목록으로 돌아가기</a>
             <h1><span id="appName" class="app-name">LangExam Apps</span> 이용약관</h1>
+            <p style="color: var(--text-secondary); font-size: 0.95rem; margin-top: 0.35rem;">개발자 / 운영 주체 (Developer / Entity): <strong>오에스비 (OSB)</strong> · LangExam</p>
         </div>
     </header>
 
@@ -237,7 +238,8 @@
             <h2>7. 문의처</h2>
             <div class="contact-box">
                 <p>본 이용약관에 대한 문의사항이 있으시면 아래 이메일로 연락해 주세요.</p>
-                <p><a href="mailto:freedom_zero@naver.com">freedom_zero@naver.com</a></p>
+                <p><strong>개발자 / 운영 주체:</strong> 오에스비 (OSB)</p>
+                <p><a href="mailto:contact@noveling.dev">contact@noveling.dev</a> · <a href="mailto:freedomzero91@gmail.com">freedomzero91@gmail.com</a></p>
             </div>
         </section>
 
@@ -253,7 +255,7 @@
     </main>
 
     <footer>
-        <p>© 2026 LangExam. All rights reserved.</p>
+        <p>© 2026 오에스비 (OSB) · LangExam. All rights reserved.</p>
     </footer>
 
     <script>
@@ -262,12 +264,12 @@
             const app = urlParams.get('app');
             
             const appNames = {
-                'topiku': 'Topiku',
-                'jlptku': 'JLPTku',
-                'hsku': 'Hsku',
-                'delfku': 'Delfku',
-                'deleku': 'Deleku',
-                'goetheku': 'Goetheku'
+                'topiku': 'TOPIK Pass: Korean Vocabulary',
+                'jlptku': 'JLPT Pass: Japanese Vocabulary',
+                'hsku': 'HSK Pass: Chinese Vocabulary',
+                'delfku': 'DELF Pass: French Vocabulary',
+                'deleku': 'DELE Pass: Spanish Vocabulary',
+                'goetheku': 'Goethe Pass: German Vocabulary'
             };
             
             const appName = appNames[app] || 'LangExam Apps';

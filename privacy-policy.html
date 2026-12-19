@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>개인정보처리방침 - LangExam</title>
+    <title>개인정보처리방침 (Privacy Policy) - 오에스비 (LangExam Apps)</title>
     <style>
         * {
             margin: 0;
@@ -42,7 +42,7 @@
             border-bottom: 1px solid var(--border);
         }
         .header-content {
-            max-width: 800px;
+            max-width: 820px;
             margin: 0 auto;
         }
         .back-link {
@@ -61,18 +61,23 @@
             font-size: 1.75rem;
             font-weight: 700;
             letter-spacing: -0.02em;
+            margin-bottom: 0.5rem;
         }
         header .app-name {
             color: var(--accent);
-            font-weight: 600;
+            font-weight: 700;
+        }
+        header .entity-line {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
         }
         main {
-            max-width: 800px;
+            max-width: 820px;
             margin: 0 auto;
             padding: 2rem 1.5rem;
         }
         section {
-            margin-bottom: 2.5rem;
+            margin-bottom: 2.25rem;
         }
         section h2 {
             font-size: 1.2rem;
@@ -82,7 +87,7 @@
             border-bottom: 2px solid var(--border);
         }
         section p {
-            margin-bottom: 1rem;
+            margin-bottom: 0.9rem;
             color: var(--text-primary);
         }
         .highlight-box {
@@ -100,11 +105,12 @@
             margin-bottom: 1rem;
         }
         li {
-            margin-bottom: 0.5rem;
+            margin-bottom: 0.45rem;
         }
         .info-grid {
             display: grid;
-            gap: 1rem;
+            gap: 0.9rem;
+            margin-top: 0.75rem;
         }
         .info-item {
             padding: 1rem;
@@ -114,14 +120,37 @@
         }
         .info-item strong {
             display: block;
-            margin-bottom: 0.5rem;
+            margin-bottom: 0.35rem;
             color: var(--accent);
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 0.75rem 0 1rem;
+            font-size: 0.93rem;
+        }
+        th, td {
+            border: 1px solid var(--border);
+            padding: 0.65rem 0.75rem;
+            text-align: left;
+            vertical-align: top;
+        }
+        th {
+            background-color: var(--bg-secondary);
+            font-weight: 600;
+        }
+        code {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 0.85rem;
+            background-color: var(--bg-secondary);
+            padding: 0.1rem 0.35rem;
+            border-radius: 4px;
+            border: 1px solid var(--border);
         }
         .contact-box {
             background-color: var(--bg-secondary);
             border-radius: 12px;
             padding: 1.5rem;
-            text-align: center;
             border: 1px solid var(--border);
         }
         .contact-box a {
@@ -129,8 +158,13 @@
             text-decoration: none;
             font-weight: 500;
         }
+        .lang-divider {
+            margin: 3rem 0 2rem;
+            padding-top: 2rem;
+            border-top: 2px solid var(--border);
+        }
         footer {
-            max-width: 800px;
+            max-width: 820px;
             margin: 0 auto;
             padding: 2rem 1.5rem;
             text-align: center;
@@ -142,123 +176,193 @@
             header h1 {
                 font-size: 1.4rem;
             }
+            th, td {
+                padding: 0.5rem;
+                font-size: 0.82rem;
+            }
         }
     </style>
 </head>
 <body>
     <header>
         <div class="header-content">
-            <a href="index.html" class="back-link">← 목록으로 돌아가기</a>
+            <a href="index.html" class="back-link">← 목록으로 돌아가기 / Back to apps</a>
             <h1><span id="appName" class="app-name">LangExam Apps</span> 개인정보처리방침</h1>
+            <p class="entity-line">개발자 / 운영 주체 (Developer / Entity): <strong>오에스비 (OSB)</strong> · LangExam</p>
         </div>
     </header>
 
     <main>
         <div class="highlight-box">
-            <p><strong>중요 안내:</strong> 본 앱은 사용자의 개인정보를 수집하거나 서버로 전송하지 않습니다. 모든 데이터는 사용자의 기기에만 로컬로 저장됩니다.</p>
+            <p><strong>적용 안내:</strong> 본 개인정보처리방침은 <strong>오에스비 (OSB)</strong>가 개발·운영하는 아래 6개의 언어 시험 학습 앱(<strong>TOPIK Pass, JLPT Pass, HSK Pass, DELF Pass, DELE Pass, Goethe Pass</strong>)에 공통 적용됩니다. 모든 앱은 회원가입을 요구하지 않으며, 학습 데이터는 사용자의 기기 내부 저장소에만 로컬로 저장됩니다.</p>
         </div>
 
         <section>
-            <h2>1. 수집하는 개인정보</h2>
-            <p><span id="appName2">LangExam Apps</span>는 사용자의 개인정보를 <strong>수집하지 않습니다</strong>.</p>
-            <ul>
-                <li>회원가입이 필요하지 않습니다</li>
-                <li>이메일, 이름, 전화번호 등 개인 식별 정보를 요구하지 않습니다</li>
-                <li>위치 정보, 연락처, 사진첩 등 기기 권한을 요청하지 않습니다</li>
-                <li>모든 데이터는 기기 낸부 저장소에만 저장되며 외부 서버로 전송되지 않습니다</li>
-            </ul>
+            <h2>1. 적용 대상 앱 및 개발자 정보</h2>
+            <p><strong>개발자 / 법인명:</strong> 오에스비 (OSB / LangExam)</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>스토어 등록 앱 이름</th>
+                        <th>패키지명 / Bundle ID</th>
+                        <th>대상 시험</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>TOPIK Pass: Korean Vocabulary</strong></td>
+                        <td><code>com.langexam.topiku.topiku</code></td>
+                        <td>TOPIK (한국어)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>JLPT Pass: Japanese Vocabulary</strong></td>
+                        <td><code>com.langexam.jlptku.jlptku</code></td>
+                        <td>JLPT (일본어)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>HSK Pass: Chinese Vocabulary</strong></td>
+                        <td><code>com.langexam.hsku.hsku</code></td>
+                        <td>HSK (중국어)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>DELF Pass: French Vocabulary</strong></td>
+                        <td><code>com.langexam.delfku.delfku</code></td>
+                        <td>DELF (프랑스어)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>DELE Pass: Spanish Vocabulary</strong></td>
+                        <td><code>com.langexam.deleku.deleku</code></td>
+                        <td>DELE (스페인어)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Goethe Pass: German Vocabulary</strong></td>
+                        <td><code>com.langexam.goetheku.goetheku</code></td>
+                        <td>Goethe-Zertifikat (독일어)</td>
+                    </tr>
+                </tbody>
+            </table>
         </section>
 
         <section>
-            <h2>2. 로컬 저장 데이터</h2>
-            <p>앱은 학습 경험 제공을 위해 다음 데이터를 기기에 로컬로 저장합니다:</p>
+            <h2>2. 수집하는 정보 및 처리 목적</h2>
+            <p><span id="appName2">오에스비 (OSB)의 LangExam Apps</span>는 이름, 이메일, 전화번호, 위치, 연락처, 사진첩 등 개인 식별 정보를 요구하거나 수집하지 않으며 회원가입 기능이 없습니다.</p>
+            <p>다만 앱 안정성 유지, 오류 분석 및 기능 개선을 위해 익명화된 다음 기술·사용 데이터가 Google Play 데이터 보안 및 App Store 앱 개인정보 보호 선언에 따라 처리될 수 있습니다(사용자 개인과 연결되지 않으며, 광고 추적 목적으로 사용되지 않습니다).</p>
             <div class="info-grid">
                 <div class="info-item">
-                    <strong>학습 진도 데이터</strong>
-                    학습한 단어, 복습 일정, SRS 알고리즘 상태 (Hive 로컬 데이터베이스)
+                    <strong>앱 상호작용 (App interactions / Product Interaction)</strong>
+                    기능 이용 빈도 등 익명화된 사용 통계 — 목적: 앱 분석 및 기능 개선 (제3자 공유 없음, 추적 미사용)
                 </div>
                 <div class="info-item">
-                    <strong>사용자 설정</strong>
-                    테마 설정(라이트/다크), 학습 목표, 알림 설정
+                    <strong>크래시 로그 (Crash logs / Crash Data)</strong>
+                    앱 비정상 종료 시 발생하는 오류 정보 — 목적: 앱 기능 유지 및 안정성 개선 (제3자 공유 없음)
                 </div>
                 <div class="info-item">
-                    <strong>학습 통계</strong>
-                    연속 학습 일수, 학습한 단어 수, 복습 통계
+                    <strong>진단 데이터 (Diagnostics / Other Diagnostic Data)</strong>
+                    성능·호환성 점검용 익명 기술 정보 — 목적: 앱 기능 유지 및 품질 개선 (제3자 공유 없음)
+                </div>
+            </div>
+            <p style="margin-top: 0.75rem;">모든 통신은 전송 중 암호화(HTTPS/TLS)됩니다.</p>
+        </section>
+
+        <section>
+            <h2>3. 기기 내 로컬 저장 데이터</h2>
+            <p>학습 기능을 제공하기 위해 아래 데이터는 사용자의 <strong>기기 내부 저장소</strong>에만 저장되며 외부 서버로 전송되지 않습니다.</p>
+            <div class="info-grid">
+                <div class="info-item">
+                    <strong>학습 진도 및 통계</strong>
+                    학습한 단어, SRS 복습 일정, 연속 학습 일수, 정답률 (Hive 로컬 데이터베이스)
+                </div>
+                <div class="info-item">
+                    <strong>사용자 설정 및 백업</strong>
+                    테마/강조 색상, 일일 목표, 알림 설정 및 사용자가 직접 내보낸 로컬 JSON 백업 파일
+                </div>
+                <div class="info-item">
+                    <strong>홈 화면 위젯 상태</strong>
+                    연속 학습 수, 오늘 학습 수, 복습 대기 개수 (기기 내 App Group / SharedPreferences)
                 </div>
             </div>
         </section>
 
         <section>
-            <h2>3. 제3자 제공</h2>
-            <p>수집된 정보가 없으므로 제3자에게 제공되는 정보는 없습니다.</p>
-        </section>
-
-        <section>
-            <h2>4. 광고 및 분석</h2>
-            <p>본 앱은 광고를 포함하지 않으며, 어떠한 분석 도구(Analytics SDK)도 사용하지 않습니다.</p>
+            <h2>4. 광고 및 제3자 서비스</h2>
+            <p>본 앱들은 제3자 광고 SDK를 포함하지 않으며 사용자 데이터를 판매하거나 광고 목적으로 공유하지 않습니다.</p>
             <ul>
-                <li>Google Analytics 미사용</li>
-                <li>Firebase Analytics 미사용</li>
-                <li>기타 추적 SDK 미사용</li>
-                <li>광고 SDK 미사용</li>
+                <li><strong>인앱 결제 처리:</strong> 선택형 평생 프리미엄 구매 및 복원은 Apple App Store, Google Play Store 및 결제 상태 검증 서비스(RevenueCat)를 통해 스토어 계정 기준으로 처리됩니다. 오에스비 (OSB)는 카드번호 등 결제 수단 원본 정보를 직접 수집하거나 저장하지 않습니다.</li>
+                <li><strong>오류 및 분석 인프라:</strong> 설정된 경우 앱 안정성 모니터링 및 익명 사용 분석을 위해 Sentry / Aptabase와 같은 진단·분석 도구가 사용될 수 있으며, 광고 추적(IDFA/AAID)에는 사용되지 않습니다.</li>
+                <li><strong>음성 발음 및 알림:</strong> 기기 내장 TTS(Text-to-Speech) 및 로컬 알림 기능을 사용합니다.</li>
             </ul>
         </section>
 
         <section>
             <h2>5. 아동 개인정보 보호</h2>
-            <p>본 앱은 13세 미만 아동을 포함한 모든 연령대에서 사용 가능합니다. 아동의 개인정보를 별도로 수집하지 않습니다.</p>
+            <p>오에스비 (OSB)의 모든 LangExam 앱은 13세 미만 아동을 포함한 모든 연령대가 사용할 수 있으며, 아동의 개인 식별 정보를 의도적으로 수집하지 않습니다.</p>
         </section>
 
         <section>
-            <h2>6. 개인정보 삭제</h2>
-            <p>모든 데이터는 기기에만 저장되므로 앱을 삭제하면 모든 학습 데이터와 설정이 완전히 삭제됩니다.</p>
-            <p>일부 데이터만 삭제를 원하시는 경우 앱 내 설정에서 데이터 초기화가 가능합니다.</p>
+            <h2>6. 데이터 보관 및 삭제</h2>
+            <p>기기에 로컬로 저장된 모든 학습 기록과 설정은 앱을 삭제하거나 앱 내 설정의 데이터 초기화 기능을 사용하면 즉시 삭제됩니다. 앱 외부로 내보낸 로컬 JSON 백업 파일은 사용자가 직접 관리·삭제할 수 있습니다.</p>
+            <p>개인정보 및 데이터 삭제 요청은 아래 문의처 이메일로 보내주시면 성실히 안내해 드립니다.</p>
         </section>
 
         <section>
-            <h2>7. 문의처</h2>
+            <h2>7. 문의처 (Contact)</h2>
             <div class="contact-box">
-                <p>개인정보 관련 문의사항이 있으시면 아래 이메일로 연락해 주세요.</p>
-                <p><a href="mailto:freedom_zero@naver.com">freedom_zero@naver.com</a></p>
+                <p><strong>개발자 / 운영 주체:</strong> 오에스비 (OSB)</p>
+                <p><strong>스토어 등록 문의 이메일:</strong> <a href="mailto:contact@noveling.dev">contact@noveling.dev</a></p>
+                <p><strong>앱 내 지원 이메일:</strong> <a href="mailto:freedomzero91@gmail.com">freedomzero91@gmail.com</a></p>
             </div>
         </section>
 
         <section>
-            <h2>8. 개인정보처리방침 변경</h2>
-            <p>본 개인정보처리방침은 변경될 수 있으며, 중요한 변경사항이 있을 경우 앱 업데이트를 통해 공지됩니다.</p>
+            <h2>8. 개인정보처리방침 변경 및 시행일</h2>
+            <p>본 개인정보처리방침은 법령 또는 서비스 변경에 따라 수정될 수 있으며, 변경 시 이 페이지 및 앱 업데이트를 통해 공지됩니다.</p>
+            <p><strong>최초 시행일:</strong> 2026년 3월 14일 &nbsp;|&nbsp; <strong>최종 개정일:</strong> 2026년 12월 19일</p>
         </section>
 
-        <section>
-            <h2>9. 시행일</h2>
-            <p>본 개인정보처리방침은 <strong>2026년 3월 14일</strong>부터 적용됩니다.</p>
-        </section>
+        <div class="lang-divider">
+            <h2 style="font-size: 1.4rem; margin-bottom: 1rem;">Privacy Policy (English Summary)</h2>
+            <p><strong>Developer / Legal Entity:</strong> 오에스비 (OSB) / LangExam</p>
+            <p>This Privacy Policy applies to all six vocabulary exam apps published by <strong>오에스비 (OSB)</strong> on Google Play and the Apple App Store:</p>
+            <ul>
+                <li><strong>TOPIK Pass: Korean Vocabulary</strong> (<code>com.langexam.topiku.topiku</code>)</li>
+                <li><strong>JLPT Pass: Japanese Vocabulary</strong> (<code>com.langexam.jlptku.jlptku</code>)</li>
+                <li><strong>HSK Pass: Chinese Vocabulary</strong> (<code>com.langexam.hsku.hsku</code>)</li>
+                <li><strong>DELF Pass: French Vocabulary</strong> (<code>com.langexam.delfku.delfku</code>)</li>
+                <li><strong>DELE Pass: Spanish Vocabulary</strong> (<code>com.langexam.deleku.deleku</code>)</li>
+                <li><strong>Goethe Pass: German Vocabulary</strong> (<code>com.langexam.goetheku.goetheku</code>)</li>
+            </ul>
+            <p><strong>No Account &amp; Local-First Storage:</strong> These apps require no account or sign-up and do not ask for your name, email, phone number, contacts, photos, or location. Your vocabulary progress, SRS schedules, streaks, settings, widget state, and optional JSON backups are stored locally on your device.</p>
+            <p><strong>Data Safety / App Privacy Disclosures:</strong> Consistent with our Google Play Data Safety and Apple App Privacy declarations, anonymized technical data may be processed solely for app functionality and analytics (not linked to your identity, not shared for advertising, not used for tracking, encrypted in transit): <em>App interactions / Product Interaction</em> (analytics), <em>Crash logs / Crash Data</em> (app functionality), and <em>Diagnostics / Other Diagnostic Data</em> (app functionality). Optional lifetime purchases are processed by Google Play / Apple App Store and verified via RevenueCat.</p>
+            <p><strong>Deletion &amp; Contact:</strong> Uninstalling an app deletes all locally stored data immediately. For privacy questions or data deletion requests, contact <strong>오에스비 (OSB)</strong> at <a href="mailto:contact@noveling.dev" style="color: var(--accent);">contact@noveling.dev</a> or <a href="mailto:freedomzero91@gmail.com" style="color: var(--accent);">freedomzero91@gmail.com</a>.</p>
+            <p><strong>Effective Date:</strong> March 14, 2026 &nbsp;|&nbsp; <strong>Last Updated:</strong> December 19, 2026</p>
+        </div>
     </main>
 
     <footer>
-        <p>© 2026 LangExam. All rights reserved.</p>
+        <p>© 2026 오에스비 (OSB) · LangExam. All rights reserved.</p>
     </footer>
 
     <script>
         (function() {
             const urlParams = new URLSearchParams(window.location.search);
             const app = urlParams.get('app');
-            
+
             const appNames = {
-                'topiku': 'Topiku',
-                'jlptku': 'JLPTku',
-                'hsku': 'Hsku',
-                'delfku': 'Delfku',
-                'deleku': 'Deleku',
-                'goetheku': 'Goetheku'
+                'topiku': 'TOPIK Pass: Korean Vocabulary',
+                'jlptku': 'JLPT Pass: Japanese Vocabulary',
+                'hsku': 'HSK Pass: Chinese Vocabulary',
+                'delfku': 'DELF Pass: French Vocabulary',
+                'deleku': 'DELE Pass: Spanish Vocabulary',
+                'goetheku': 'Goethe Pass: German Vocabulary'
             };
-            
-            const appName = appNames[app] || 'LangExam Apps';
-            
-            document.getElementById('appName').textContent = appName;
-            const appName2 = document.getElementById('appName2');
-            if (appName2) appName2.textContent = appName;
-            
-            document.title = '개인정보처리방침 - ' + appName;
+
+            if (app && appNames[app]) {
+                const appName = appNames[app];
+                document.getElementById('appName').textContent = appName;
+                const appName2 = document.getElementById('appName2');
+                if (appName2) appName2.textContent = appName + ' (개발자: 오에스비)';
+                document.title = '개인정보처리방침 (Privacy Policy) - ' + appName + ' | 오에스비';
+            }
         })();
     </script>
 </body>
